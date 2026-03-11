@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{pageTitle}}</title>
+  <style>
+    :root {
+      --bg: #071522;
+      --card: #0f2133;
+      --card-soft: #122941;
+      --text: #eef6ff;
+      --muted: #b9c7d8;
+      --gold: #c8a35f;
+      --teal: #1fb7b0;
+      --line: #223b52;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Heebo", "Assistant", Arial, sans-serif;
+      background: radial-gradient(1200px 700px at 80% -10%, #10304a 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; }
+    .brand {
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 18px 20px;
+      background: rgba(15,33,51,.75);
+      backdrop-filter: blur(3px);
+    }
+    .brand h1 { margin: 0; font-size: 34px; }
+    .brand p { margin: 6px 0 0; color: var(--muted); font-size: 18px; }
+    .section {
+      margin-top: 16px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    h2 { margin: 0 0 10px; color: var(--gold); font-size: 22px; }
+    .grid {
+      display: grid;
+      gap: 10px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .item {
+      background: var(--card-soft);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .item strong { color: var(--teal); display: block; font-size: 14px; }
+    .item span { font-size: 20px; font-weight: 700; }
+    ul { margin: 0; padding-right: 18px; }
+    li { margin-bottom: 8px; }
+    .math {
+      border-right: 3px solid var(--gold);
+      padding-right: 12px;
+      color: var(--muted);
+    }
+    .actions { display: grid; gap: 10px; margin-top: 10px; }
+    .actions a {
+      display: block;
+      text-decoration: none;
+      color: #fff;
+      padding: 14px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      text-align: center;
+    }
+    .actions a:nth-child(1){ background: linear-gradient(90deg, #1b3e63, #195176); border-color: #2f628f; }
+    .actions a:nth-child(2){ background: linear-gradient(90deg, #0f8f5e, #16a36d); border-color: #34be8a; }
+    .actions a:nth-child(3){ background: linear-gradient(90deg, #8b6c36, #b08b43); border-color: #d1ab5e; }
+    footer { margin-top: 16px; text-align: center; color: var(--muted); font-size: 14px; }
+    footer a { color: var(--teal); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="brand">
+      <h1>{{businessName}}</h1>
+      <p>{{subtitle}}</p>
+    </section>
+
+    <section class="section">
+      <h2>תמונת מצב</h2>
+      <div class="grid">{{snapshotCards}}</div>
+    </section>
+
+    <section class="section">
+      <h2>פער ההמרה (מודל שמרני)</h2>
+      <div class="math">{{mathBlock}}</div>
+    </section>
+
+    <section class="section">
+      <h2>מה יכול לשפר את התוצאה</h2>
+      <ul>{{growthItems}}</ul>
+    </section>
+
+    <section class="section">
+      <h2>השלב הבא</h2>
+      <p>{{nextStepText}}</p>
+      <div class="actions">
+        <a href="{{websiteUrl}}" target="_blank" rel="noopener">לאתר WebCraft Media</a>
+        <a href="{{whatsappUrl}}" target="_blank" rel="noopener">דברו עם שלמה ב-WhatsApp</a>
+        <a href="{{calendarUrl}}" target="_blank" rel="noopener">לקביעת שיחת היכרות</a>
+      </div>
+    </section>
+
+    <footer>
+      <a href="{{websiteUrl}}" target="_blank" rel="noopener">WebCraft Media</a> · {{contactPhone}}<br/>
+      {{footerNote}}
+    </footer>
+  </main>
+</body>
+</html>
