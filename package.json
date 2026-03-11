@@ -1,0 +1,8 @@
+{
+  "name": "webcraft-micro-audits",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "generate": "node scripts/generate-audit.js"
+  }
+}
